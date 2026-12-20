@@ -4,7 +4,7 @@ pipeline {
     environment {
         APP_NAME = 'calc-app'
         IMAGE    = "calc-app:${BUILD_NUMBER}"
-        REG_NO   = 'FA23-BSE-16'
+        REG_NO   = 'FA23-BSE-162'
     }
 
     options {
